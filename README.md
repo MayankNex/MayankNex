@@ -5,7 +5,7 @@
 ### Student Developer · Cybersecurity Learner · Python & AI Explorer
 
 <p>
-  <strong>MayankNex GitHub</strong> is the official GitHub profile of Mayank, a student developer learning cybersecurity, Python, Linux, networking, and artificial intelligence. Find MayankNex projects, experiments, and practical learning notes on this profile.
+  <strong>MayankNex</strong> is the GitHub profile of Mayank, a student developer learning cybersecurity, Python, Linux, networking, and artificial intelligence. Explore projects, experiments, and practical learning notes here.
 </p>
 
 <p>
