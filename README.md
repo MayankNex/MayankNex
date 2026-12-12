@@ -1,10 +1,11 @@
 <div align="center">
 
 # 👾 MayankNex
-### GitHub Profile · Student Developer · Cybersecurity Learner
+
+### Student Developer · Cybersecurity Learner · Python & AI Explorer
 
 <p>
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=21&duration=2800&pause=900&color=A78BFA&center=true&vCenter=true&width=650&lines=Learning+Cybersecurity;Building+with+Python;Exploring+Linux+and+Networking;Learning+AI+and+Automation" alt="MayankNex introduction"/>
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=21&duration=2800&pause=900&color=A78BFA&center=true&vCenter=true&width=650&lines=Learning+how+systems+work;Building+small%2C+useful+tools;Exploring+Python%2C+Linux+%26+Security;Creating+with+curiosity+%F0%9F%9F%A3" alt="Typing introduction"/>
 </p>
 
 [![GitHub](https://img.shields.io/badge/GitHub-MayankNex-181717?style=for-the-badge&logo=github)](https://github.com/MayankNex)
@@ -14,36 +15,45 @@
 
 ---
 
-## About MayankNex
+## 🌐 Personal Portfolio
 
-Hey! I'm Mayank, a student developer learning programming, cybersecurity, and practical technology.
+A responsive portfolio focused on cybersecurity, AI, cloud learning, and selected projects.
 
-I use this GitHub profile to share projects, experiments, and what I'm learning.
+- **Website source:** [index.html](./index.html)
+- **GitHub profile:** [@MayankNex](https://github.com/MayankNex)
+
+> To publish the live website, enable GitHub Pages for this repository: **Settings → Pages → Deploy from a branch → main → /(root) → Save**. Once enabled, the site will be available at `https://mayanknex.github.io/MayankNex/`.
+
+---
+
+## 🧑‍💻 About
+
+Hey! I'm **Mayank**, a student developer interested in understanding technology from the inside out.
 
 - 🔐 Learning cybersecurity and defensive security fundamentals.
 - 🐍 Building projects with Python.
 - 🐧 Exploring Linux, networking, and command-line tools.
-- 🤖 Exploring AI tools, agents, and automation.
+- 🤖 Curious about AI agents and automation.
 - 🧪 Practising in learning environments and systems where I have permission.
 
-**My approach:** learn the fundamentals, build useful projects, test carefully, and document what I learn.
+**My approach:** learn the fundamentals, build practical projects, test carefully, and document what I learn.
 
-## Technologies I'm exploring
+## 🛠️ Technologies I'm exploring
 
 <p>
-  <img src="https://skillicons.dev/icons?i=python,linux,bash,git,github,vscode,html,css,js,go" alt="Python, Linux, Bash, Git, GitHub, VS Code, HTML, CSS, JavaScript and Go"/>
+  <img src="https://skillicons.dev/icons?i=python,linux,bash,git,github,vscode,html,css,js,go" alt="Technologies"/>
 </p>
 
-## Featured GitHub projects
+## 🚀 Featured projects
 
-| Project | Description |
+| Project | What it is |
 |---|---|
-| [🛡️ SENTINEL-X](https://github.com/MayankNex/SENTINEL-X-v1.0-) | URL heuristic analysis with a Streamlit dashboard and optional AI explanations. |
-| [🌐 NetGuard](https://github.com/MayankNex/NetGuard) | Python utility for system details and DNS learning. |
-| [🧠 ARTEX](https://github.com/MayankNex/ARTEX) | Security-testing project for authorized labs and scoped assessments. |
-| [🧩 Vulnora-AI](https://github.com/MayankNex/Vulnora-AI) | Exploring vulnerability information and remediation workflows with AI. |
+| [🛡️ SENTINEL-X](https://github.com/MayankNex/SENTINEL-X-v1.0-) | Offline URL heuristic analysis with a Streamlit dashboard and optional AI explanations. |
+| [🌐 NetGuard](https://github.com/MayankNex/NetGuard) | Beginner-friendly Python utility for system details and DNS learning. |
+| [🧠 ARTEX](https://github.com/MayankNex/ARTEX) | An advanced AI security-testing project fork; intended only for authorized labs and scoped assessments. |
+| [🧩 Vulnora-AI](https://github.com/MayankNex/Vulnora-AI) | Security-focused AI project exploring vulnerability information and remediation workflows. |
 
-## Currently learning
+## 🎯 Currently learning
 
 - Python programming and software design
 - Computer networks and Linux fundamentals
@@ -51,16 +61,16 @@ I use this GitHub profile to share projects, experiments, and what I'm learning.
 - AI-assisted development and automation
 - Testing, documentation, and Git workflows
 
-## GitHub activity
+## 📊 GitHub activity
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=MayankNex&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" alt="MayankNex GitHub statistics"/>
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=MayankNex&layout=compact&theme=tokyonight&hide_border=true" alt="Most used programming languages"/>
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=MayankNex&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" alt="GitHub stats"/>
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=MayankNex&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages"/>
 </p>
 
-## Find me on GitHub
+## 🤝 Connect
 
-**Profile:** [github.com/MayankNex](https://github.com/MayankNex)
+- GitHub: [@MayankNex](https://github.com/MayankNex)
 
 ---
 
