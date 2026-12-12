@@ -1,8 +1,16 @@
 <div align="center">
 
-# 👾 MayankNex
+# MayankNex | GitHub Profile of Mayank
 
 ### Student Developer · Cybersecurity Learner · Python & AI Explorer
+
+<p>
+  <strong>MayankNex</strong> is the GitHub profile of Mayank, a student developer learning cybersecurity, Python, Linux, networking, and artificial intelligence. Explore projects, experiments, and practical learning notes here.
+</p>
+
+<p>
+  <a href="https://github.com/MayankNex">Visit the official MayankNex GitHub profile</a>
+</p>
 
 <p>
   <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=21&duration=2800&pause=900&color=A78BFA&center=true&vCenter=true&width=650&lines=Learning+how+systems+work;Building+small%2C+useful+tools;Exploring+Python%2C+Linux+%26+Security;Creating+with+curiosity+%F0%9F%9F%A3" alt="Typing introduction"/>
