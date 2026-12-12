@@ -1,6 +1,6 @@
 <div align="center">
 
-# MayankNex GitHub Profile | Official GitHub of Mayank
+# MayankNex | GitHub Profile of Mayank
 
 ### Student Developer · Cybersecurity Learner · Python & AI Explorer
 
